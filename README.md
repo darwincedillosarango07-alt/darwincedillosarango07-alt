@@ -1,42 +1,42 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Hola,%20soy%20Santos%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20·%20Web%20·%20Mobile%20Developer&descAlignY=58&descSize=18" width="100%" alt="Santos — Full Stack Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Hola,%20soy%20Santos&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20·%20Web%20·%20Mobile%20Developer&descAlignY=58&descSize=18" width="100%" alt="Santos — Full Stack Developer"/>
 
 <a href="https://github.com/darwincedillosarango07-alt">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=600&lines=Desarrollador+Full+Stack+%7C+Full+Stack+Developer;Web+%2B+Mobile+%2B+Backend;Construyendo+apps+para+el+Per%C3%BA+%F0%9F%87%B5%F0%9F%87%AA;Abierto+a+trabajo+%7C+Open+to+work" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=600&lines=Desarrollador+Full+Stack+%7C+Full+Stack+Developer;Web+%2B+Mobile+%2B+Backend;Construyendo+apps+para+el+Per%C3%BA;Abierto+a+trabajo+%7C+Open+to+work" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![Ubicación](https://img.shields.io/badge/📍_Tumbes,_Perú-0f172a?style=for-the-badge)
-![Abierto a trabajo](https://img.shields.io/badge/💼_Abierto_a_trabajo_·_Open_to_work-16a34a?style=for-the-badge)
+![Ubicación](https://img.shields.io/badge/Tumbes,_Perú-0f172a?style=for-the-badge)
+![Abierto a trabajo](https://img.shields.io/badge/Abierto_a_trabajo_·_Open_to_work-16a34a?style=for-the-badge)
 ![Seguidores](https://img.shields.io/github/followers/darwincedillosarango07-alt?label=Seguidores&style=for-the-badge&logo=github&color=2563eb)
 
 </div>
 
 ---
 
-## 🧑‍💻 Sobre mí · About me
+## Sobre mí · About me
 
-**🇵🇪 Español**
+**Español**
 
 Soy **Santos**, desarrollador **Full Stack** de **Tumbes, Perú**. Me gusta construir productos completos: desde la base de datos y la API hasta la app móvil y la interfaz web. Trabajo en proyectos que resuelven problemas reales del día a día en el Perú, como encontrar trabajo cerca de casa o agilizar los pedidos de un restaurante.
 
-- 🚀 Mi proyecto principal es **ChambaCerca**, una app de empleos y servicios geolocalizados.
-- 🌱 Actualmente estoy aprendiendo y profundizando en **Rust** y **Flutter**.
-- 💼 Estoy **abierto a oportunidades** de trabajo y proyectos freelance.
+- Mi proyecto principal es **ChambaCerca**, una app de empleos y servicios geolocalizados.
+- Actualmente estoy aprendiendo y profundizando en **Rust** y **Flutter**.
+- Estoy **abierto a oportunidades** de trabajo y proyectos freelance.
 
-**🇺🇸 English**
+**English**
 
 I'm **Santos**, a **Full Stack developer** from **Tumbes, Peru**. I enjoy building complete products, from the database and API to the mobile app and the web interface. My projects focus on everyday problems in Peru, like finding work close to home or speeding up restaurant orders.
 
-- 🚀 My main project is **ChambaCerca**, a location-based jobs and services app.
-- 🌱 I'm currently learning and going deeper into **Rust** and **Flutter**.
-- 💼 I'm **open to job opportunities** and freelance projects.
+- My main project is **ChambaCerca**, a location-based jobs and services app.
+- I'm currently learning and going deeper into **Rust** and **Flutter**.
+- I'm **open to job opportunities** and freelance projects.
 
 ---
 
-## 🛠️ Tecnologías · Tech stack
+## Tecnologías · Tech stack
 
 **Principales · Main**
 
@@ -67,12 +67,12 @@ I'm **Santos**, a **Full Stack developer** from **Tumbes, Peru**. I enjoy buildi
 
 ---
 
-## 🚀 Proyectos destacados · Featured projects
+## Proyectos destacados · Featured projects
 
-> 🔒 Estos proyectos son de código privado. Puedo mostrarlos en una demo o entrevista.
+> Estos proyectos son de código privado. Puedo mostrarlos en una demo o entrevista.
 > *These projects are private. I'm happy to walk through them in a demo or interview.*
 
-### 📍 ChambaCerca
+### ChambaCerca
 
 **ES:** App de **empleos y servicios geolocalizados para el Perú**. Conecta a personas que buscan trabajo o un servicio con oportunidades cercanas. Tiene app móvil, cliente de escritorio y una API propia, con contraseñas protegidas con Argon2id y datos sensibles cifrados.
 
@@ -85,7 +85,7 @@ I'm **Santos**, a **Full Stack developer** from **Tumbes, Peru**. I enjoy buildi
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_+_PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
-### 🍽️ Komanda
+### Komanda
 
 **ES:** Sistema de **autogestión de pedidos para restaurantes**. Los clientes piden desde una tablet en la mesa o escaneando un QR con su celular, y el pedido llega al instante a cocina y recepción. La cuenta se paga con **Yape** o en efectivo, con recibo digital. El servidor ya está terminado y tiene pruebas automatizadas.
 
@@ -97,7 +97,7 @@ I'm **Santos**, a **Full Stack developer** from **Tumbes, Peru**. I enjoy buildi
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![WebSockets](https://img.shields.io/badge/WebSockets_(tiempo_real)-555555?style=flat-square)
 
-### 🎵 Studio528
+### Studio528
 
 **ES:** Web interactiva estilo **vinilo** con reproductor de audio y letra sincronizada (formato LRC). Todo está en un solo archivo, sin dependencias ni compilación, y se adapta a móviles.
 
@@ -109,7 +109,7 @@ I'm **Santos**, a **Full Stack developer** from **Tumbes, Peru**. I enjoy buildi
 
 ---
 
-## 📊 Estadísticas · GitHub stats
+## Estadísticas · GitHub stats
 
 <div align="center">
 
@@ -125,7 +125,7 @@ I'm **Santos**, a **Full Stack developer** from **Tumbes, Peru**. I enjoy buildi
 
 <div align="center">
 
-⭐ *¡Gracias por visitar mi perfil! · Thanks for stopping by!*
+*¡Gracias por visitar mi perfil! · Thanks for stopping by!*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" alt="footer"/>
 
